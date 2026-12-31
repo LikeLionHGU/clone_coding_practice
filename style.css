@@ -1,158 +1,122 @@
-
 * {
     box-sizing: border-box;
+    margin: 0;
+    padding: 0;
 }
 
 body {
-    margin: 0;
-    padding: 20px;
-    min-height: 100vh;
-    font-family: Arial, sans-serif;
-    background-color: #f2f4f8;
-
+    font-family: sans-serif;
+    background-color: #f5f6f8;
     display: flex;
     justify-content: center;
-    align-items: center;
+    padding: 40px 16px;
 }
 
-/* 프로필 카드 */
-
-.profile {
+/* 전체 카드 */
+.card {
     width: 100%;
-    max-width: 500px;
-    background-color: white;
-    border-radius: 24px;
+    max-width: 420px;
+    background-color: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
     overflow: hidden;
-    box-shadow: 0 8px 30px #00000015;
 }
 
-/* 배너 */
-
+/* 상단 그라데이션 배너 */
 .banner {
-    height: 180px;
-    background: linear-gradient(120deg, #a78bfa, #c4b5fd, #bae6fd);
+    height: 150px;
+    background: linear-gradient(120deg, #5b009e, #2400ff, #9ec5ff);
 }
 
-/* 프로필 내용 */
-
-.content {
-    position: relative;
-    padding: 64px 28px 28px;
+/* 배너 아래 흰색 영역 */
+.card-body {
+    padding: 0 24px 24px;
 }
 
-/* 프로필 이미지 */
-
-.profile-image {
-    position: absolute;
-    top: -50px;
-    left: 28px;
-
+/* 동그란 프로필 사진  */
+.profile-img {
     width: 100px;
     height: 100px;
-    border: 5px solid white;
     border-radius: 50%;
-    background-color: #fff0d8;
-
-    display: flex;
-    justify-content: center;
-    align-items: center;
-
-    font-size: 48px;
+    object-fit: cover;
+    border: 4px solid #ffffff;
+    margin-top: -50px;
+    margin-bottom: 12px;
+    background-color: #ffffff;
 }
 
-/* 이름과 좋아요 버튼 */
-
-.name-area {
+/* 이름과 좋아요 버튼 가로 정렬 */
+.row {
     display: flex;
     justify-content: space-between;
-    align-items: center;
-    gap: 10px;
+    align-items: flex-start;
+    gap: 8px;
 }
 
-h1 {
-    margin: 0;
-    font-size: 28px;
-    color: #202530;
-}
-
-.username {
-    margin: 6px 0 0;
-    font-size: 14px;
-    color: #9299a8;
-}
-
-/* 좋아요 버튼 */
-
-#like-button {
-    padding: 12px 18px;
-    border: none;
-    border-radius: 12px;
-    background-color: #ede9fe;
-    color: #7655ce;
-    font-size: 14px;
+#title {
+    font-size: 24px;
     font-weight: bold;
-    cursor: pointer;
-    transition: 0.2s;
 }
 
-#like-button:hover {
-    background-color: #ddd6fe;
-}
-
-#like-button:active {
-    transform: scale(0.95);
-}
-
-/* 자기소개 */
-
-.intro {
-    margin: 20px 0 12px;
-    line-height: 1.7;
-    color: #555d6b;
-}
-
-.location {
+.handle {
     font-size: 14px;
-    color: #9299a8;
+    color: #888888;
+    margin-top: 2px;
 }
 
-/* 기술 스택 */
+#like-btn {
+    padding: 6px 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    background-color: #ffffff;
+    cursor: pointer;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.bio {
+    font-size: 14px;
+    color: #333333;
+    margin-top: 16px;
+}
+
+.meta {
+    font-size: 12px;
+    font-weight: bold;
+    margin-top: 14px;
+}
 
 .skills {
     display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-    margin: 20px 0;
+    gap: 12px;
+    margin-top: 10px;
 }
 
-.skills span {
-    padding: 8px 14px;
-    background-color: #f1f3f7;
-    border-radius: 20px;
-    font-size: 13px;
-    color: #606979;
+.skills button {
+    font-size: 12px;
+    font-weight: bold;
+    border: none;
+    background: transparent;
+    padding: 0;
 }
 
-/* 게시물, 팔로워, 좋아요 */
-
+/* 하단 게시물, 팔로워,  좋아요 */
 .numbers {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-
-    border-top: 1px solid #eeeeee;
-    padding-top: 24px;
+    display: flex;
+    justify-content: center;
     text-align: center;
+    gap: 36px;
+    margin-top: 24px;
 }
 
-.number {
-    margin: 0;
+.number,
+.heart {
     font-size: 24px;
     font-weight: bold;
-    color: #202530;
 }
 
 .label {
-    margin: 6px 0 0;
     font-size: 13px;
-    color: #9299a8;
+    color: #555555;
+    margin-top: 2px;
 }
