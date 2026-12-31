@@ -1,13 +1,14 @@
+let count =0;
 
-let count = 0;
+const likeButton = document.getElementById("like")
+const likeCount = document.getElementById("count")
+const totallikes = document.getElementById("totallikes")
 
-const likeButton = document.getElementById("like-button");
-const likeCount = document.getElementById("like-count");
-const totalLikes = document.getElementById("total-likes");
-
-likeButton.addEventListener("click", function () {
+likeButton.addEventListener("click", function(){
     count++;
-
     likeCount.textContent = count;
-    totalLikes.textContent = count;
-});
+    totallikes.textContent = count;
+
+
+
+})
